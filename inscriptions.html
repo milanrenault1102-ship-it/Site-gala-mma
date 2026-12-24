@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscriptions – Nuit de la Cage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Nuit de la Cage</a>
+    <nav><a href="index.html">Présentation</a><a href="evenement.html">L’événement</a><a href="programme.html">Programme</a><a href="infos.html">Infos pratiques</a><a href="inscriptions.html" aria-current="page">Inscriptions</a></nav>
+  </header>
+  <main>
+    <h1>Inscriptions</h1>
+    <p class="intro">Réservez votre place pour le week-end ou inscrivez-vous comme combattant ou bénévole.</p>
+    <form action="mailto:contact@exemple.fr" method="post" enctype="text/plain">
+      <label for="nom">Nom</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="prenom">Prénom</label>
+      <input type="text" id="prenom" name="prenom" required>
+
+      <label for="email">Adresse e-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="profil">Je m’inscris en tant que</label>
+      <select id="profil" name="profil">
+        <option>Spectateur</option>
+        <option>Combattant</option>
+        <option>Bénévole</option>
+      </select>
+
+      <fieldset>
+        <legend>Jour(s) de présence</legend>
+        <label class="choix"><input type="checkbox" name="jour" value="samedi"> Samedi 12 juin</label>
+        <label class="choix"><input type="checkbox" name="jour" value="dimanche"> Dimanche 13 juin</label>
+      </fieldset>
+
+      <label for="message">Message (facultatif)</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+
+      <button class="bouton" type="submit">Envoyer mon inscription</button>
+    </form>
+  </main>
+  <footer>Projet étudiant, événement fictif. Université Paris Nanterre, 2026-2027.</footer>
+</body>
+</html>

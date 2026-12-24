@@ -1,0 +1,41 @@
+:root{--fond:#f3f5f8;--encre:#111a33;--doux:#4a5470;--rouge:#c4162a;--bleu:#1743a6;--trait:#cdd3df}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:var(--fond);color:var(--encre);line-height:1.6}
+/* Coin rouge / coin bleu : la signature du site */
+header{background:var(--encre);color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 6vw;border-bottom:8px solid;border-image:linear-gradient(90deg,var(--rouge) 50%,var(--bleu) 50%) 1}
+header a{color:#fff;text-decoration:none}
+.logo,h1,h2{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.01em}
+.logo{font-size:1.5rem}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem}
+nav a{padding:.25rem 0;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:#fff}
+main{max-width:960px;margin:0 auto;padding:3rem 6vw}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;margin-bottom:1rem}
+h2{font-size:1.6rem;margin:2.5rem 0 .75rem}
+p{max-width:65ch}
+.intro{font-size:1.2rem;color:var(--doux)}
+.hero{padding-bottom:2rem;border-bottom:1px solid var(--trait)}
+.bouton{display:inline-block;margin-top:1.5rem;padding:.75rem 1.5rem;background:var(--rouge);color:#fff;text-decoration:none;font-weight:600}
+.bouton:hover{background:var(--bleu)}
+a:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.colonnes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
+.infos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:2rem}
+.infos div{border-left:6px solid var(--rouge);padding-left:1rem}
+.infos div:nth-child(even){border-color:var(--bleu)}
+dt{color:var(--doux)}
+dd{font-weight:700;font-size:1.15rem}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:.75rem 1rem;border-bottom:1px solid var(--trait)}
+th{background:var(--encre);color:#fff}
+td:first-child{white-space:nowrap;font-weight:600}
+footer{text-align:center;padding:2rem 6vw;color:var(--doux);font-size:.9rem}
+ul{margin:.5rem 0 0 1.25rem}
+li{margin-bottom:.35rem}
+form{display:grid;gap:.5rem;max-width:520px;margin-top:2rem}
+form label{font-weight:600;margin-top:.75rem}
+input[type=text],input[type=email],select,textarea{width:100%;padding:.65rem;border:1px solid var(--trait);background:#fff;font:inherit}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+fieldset{border:1px solid var(--trait);padding:.75rem 1rem;margin-top:.75rem}
+legend{font-weight:600;padding:0 .4rem}
+form .choix{display:block;font-weight:400;margin-top:.25rem}
+form .bouton{border:0;cursor:pointer;font:inherit;font-weight:600;justify-self:start}
